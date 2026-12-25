@@ -60,6 +60,20 @@ Filtre takılırsa çıktı 512x512 siyah görsel olur.
   karakter referansı ya da metinde yeni arka planın net tarifi denenmeli.
 - Script tek referans resim alıyor; AI Playground ayarı dörde kadar destekliyor.
 
+## Tutarlılık denemesi (4 kare, 2026-12-25)
+Yöntem: önce karakterin düz beyaz arka planlı tam boy referansı üretildi (seed 100), sonra bu tek
+referanstan 4 sahne üretildi (seed 201-204): yatakta uyanma, otobüse koşma, ofis masası, kanepede kedi.
+Dosyalar `output\comic_00005_.png` (referans) ve `comic_00006_` – `00009_`. Kare başına 85-93 sn.
+
+- **Korunan:** saç, yuvarlak gözlük, lacivert kazak, ayakkabı, genel yüz; yandan görünüşte de.
+- **Kayan:** sakal bazı karelerde keçi sakaldan kalın sakala dönüyor (1. ve 4. kare); 1. karede
+  gölgeleme daha ayrıntılı ve pantolon yeşile çalıyor.
+- **Arka plan:** metinde mekân tarif edilmezse beyaz kalıyor (3. kare, "ofis" yazılmadı).
+- Düz arka planlı referans, eski arka plan eşyalarının sızmasını bu denemede önledi.
+
+Sonraki iyileştirme fikri: her metne sabit karakter tarifi ("short goatee, no full beard") ve
+sabit tarz cümlesi eklemek. Denenmedi.
+
 ## Model lisansları (2026-12-25'te model sayfalarından kontrol edildi)
 | Model | Lisans | Kaynak |
 |---|---|---|
