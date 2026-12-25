@@ -1,8 +1,11 @@
 # Durum
 
-Son güncelleme: 2026-11-02
+Son güncelleme: 2026-12-25
 
 ## Son yapılan
+- Comic bağlantı testi BİTTİ: `scripts/comic-test-generate.mjs` referans resim + İngilizce metinden
+  FLUX.2 klein 4B ile laptopta görsel üretiyor (görsel başına yaklaşık 1,5-2 dk).
+  Ayrıntı: `docs/COMIC.md`. Dal: `comic-yerel-uretim` (push edilmedi).
 - Windows derleme görevi BİTTİ: CLAUDE.md komutları geçti, `BananaStudio.exe` açılıyor,
   `FAL_KEY` Credential Manager'a kaydoldu, mock üretim testi geçti.
 - Windows kullanım hataları görevi BİTTİ: Provider API Keys penceresi DPI'ya göre
