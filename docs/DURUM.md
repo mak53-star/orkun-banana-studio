@@ -3,6 +3,11 @@
 Son güncelleme: 2026-12-25
 
 ## Son yapılan
+- Nashi ve Clipboardline fork'landı (`mak53-star/orkun-nashi-app`, `orkun-clipboardline`), yan klasörlere
+  klonlandı. İkisi de YARIM, `windows-derleme` dalında, commit yok:
+  Nashi: derleme ve 1849 motor testi geçti; uygulama testi için FFmpeg, yt-dlp, Deno (~250 MB) indirme onayı bekliyor.
+  Clipboardline: `npm test` 504/505; McAfee `windows-bridge.ps1` dosyasını siliyor, klasör dışlaması bekliyor.
+- Dış klasördeki eski `docs/` kopyası `_yedek-eski-docs-2026-11-02/` içine taşındı; Nashi KARARLAR.md'de AKTİF.
 - Comic bağlantı testi BİTTİ: `scripts/comic-test-generate.mjs` referans resim + İngilizce metinden
   FLUX.2 klein 4B ile laptopta görsel üretiyor (görsel başına yaklaşık 1,5-2 dk).
   Ayrıntı: `docs/COMIC.md`. Dal: `comic-yerel-uretim` (push edilmedi).
